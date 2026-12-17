@@ -34,14 +34,14 @@ section{padding:78px 0}.intro{max-width:760px;margin-bottom:32px}.band{backgroun
 <section id="work"><div class="wrap">
 <div class="intro"><div class="kicker">Selected work</div><h2>Explore our drawing portfolio.</h2><p>Select a discipline to view the relevant technical drawing samples. Confidential project and client information has been concealed.</p></div>
 <div class="category-grid" aria-label="Portfolio categories">
-<button class="category-card active" type="button" data-category="millwork"><span class="num">01 / PORTFOLIO</span><h3>Millwork Drawings</h3><p>Furniture, joinery, kitchen and wardrobe technical detailing.</p><span class="count">14 drawing samples →</span></button>
+<button class="category-card" type="button" data-category="millwork"><span class="num">01 / PORTFOLIO</span><h3>Millwork Drawings</h3><p>Furniture, joinery, kitchen and wardrobe technical detailing.</p><span class="count">14 drawing samples →</span></button>
 <button class="category-card" type="button" data-category="upholstery"><span class="num">02 / PORTFOLIO</span><h3>Upholstery Drawings</h3><p>Upholstered furniture detailing and construction drawings.</p><span class="count">6 drawing samples →</span></button>
 <button class="category-card" type="button" data-category="gfc"><span class="num">03 / PORTFOLIO</span><h3>GFC Drawings</h3><p>General / Good for Construction drawing documentation.</p><span class="count">Portfolio coming soon</span></button>
 </div>
-<div class="gallery-head"><div><h3 id="galleryTitle">Millwork Drawings</h3><p id="galleryDescription">Selected millwork technical drawing samples</p></div><span class="kicker" id="galleryCount">14 SAMPLES</span></div>
-<div class="portfolio" id="portfolioGallery"></div>
+<div class="gallery-head" id="galleryHead" hidden><div><h3 id="galleryTitle">Millwork Drawings</h3><p id="galleryDescription">Selected millwork technical drawing samples</p></div><span class="kicker" id="galleryCount">14 SAMPLES</span></div>
+<div class="portfolio" id="portfolioGallery" hidden></div>
 <div class="empty-state" id="gfcEmpty" hidden><h3>GFC Drawing Portfolio Coming Soon</h3><p>Approved GFC samples will be added here once available.</p></div>
-<p class="portfolio-note" style="font-size:12px;color:var(--muted);margin-top:18px">Portfolio samples are displayed for reference. Client and project-identifying details have been masked.</p>
+<p class="portfolio-note" id="portfolioNote" hidden style="font-size:12px;color:var(--muted);margin-top:18px">Portfolio samples are displayed for reference. Client and project-identifying details have been masked.</p>
 </div></section>
 <section class="band" id="services"><div class="wrap"><div class="intro"><div class="kicker">What we do</div><h2>Technical services for real-world production.</h2><p>Clear, coordinated documentation that helps turn concepts into buildable outcomes.</p></div>
 <div class="grid">
@@ -63,8 +63,10 @@ document.getElementById('year').textContent=new Date().getFullYear();
 const files={millwork:[1,2,3,4,9,10,11,12,13,16,17,18,19,22],upholstery:[5,6,7,8,20,21],gfc:[]};
 const titles={millwork:'Millwork Drawings',upholstery:'Upholstery Drawings',gfc:'GFC Drawings'};
 const gallery=document.getElementById('portfolioGallery'),empty=document.getElementById('gfcEmpty');
+const galleryHead=document.getElementById('galleryHead'),portfolioNote=document.getElementById('portfolioNote');
 function showCategory(category){
  document.querySelectorAll('.category-card').forEach(card=>card.classList.toggle('active',card.dataset.category===category));
+ galleryHead.hidden=false;portfolioNote.hidden=false;gallery.hidden=category==='gfc';
  document.getElementById('galleryTitle').textContent=titles[category];
  document.getElementById('galleryDescription').textContent=category==='gfc'?'Approved GFC samples will be displayed here.':'Selected '+titles[category].toLowerCase()+' samples';
  document.getElementById('galleryCount').textContent=files[category].length?files[category].length+' SAMPLES':'COMING SOON';
@@ -84,7 +86,7 @@ function showCategory(category){
  });
 }
 document.querySelectorAll('.category-card').forEach(card=>card.addEventListener('click',()=>showCategory(card.dataset.category)));
-showCategory('millwork');
+// Keep all drawing previews hidden until a visitor selects a portfolio category.
 const lightbox=document.getElementById('lightbox'),largeImage=document.getElementById('lightboxImage');
 gallery.addEventListener('click',event=>{const button=event.target.closest('.preview');if(!button)return;largeImage.src=button.dataset.image;lightbox.classList.add('open');document.getElementById('closeLightbox').focus()});
 function closePreview(){lightbox.classList.remove('open');largeImage.src=''}
