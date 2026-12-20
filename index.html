@@ -191,6 +191,49 @@ body{background-image:linear-gradient(rgba(9,9,8,.60),rgba(9,9,8,.60)),url("data
 header .links a[aria-current="page"]{color:var(--gold)}
 header .links a[aria-current="page"]:after{right:0}
 
+
+/* VIP founder / studio profile page */
+.founder-page{position:relative;overflow:hidden;padding:92px 0 54px;background:linear-gradient(115deg,rgba(10,10,9,.9),rgba(16,14,10,.82))}
+.founder-page:before{content:"";position:absolute;right:-8%;top:4%;width:58%;height:82%;border:1px solid rgba(213,184,117,.13);background:repeating-linear-gradient(0deg,transparent 0 82px,rgba(213,184,117,.055) 83px,transparent 84px),repeating-linear-gradient(90deg,transparent 0 82px,rgba(213,184,117,.055) 83px,transparent 84px);pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 28%,#000)}
+.founder-page>.wrap{position:relative;z-index:1}
+.founder-hero{display:grid;grid-template-columns:minmax(300px,.88fr) 1.12fr;gap:clamp(42px,7vw,105px);align-items:center}
+.founder-portrait-wrap{position:relative;max-width:520px}
+.portrait-index{font-size:9px;letter-spacing:2.6px;color:var(--gold);padding:0 0 15px;border-bottom:1px solid rgba(213,184,117,.35)}
+.portrait-index span{color:#827967}
+.founder-portrait-wrap .founder-photo{width:100%;height:clamp(440px,48vw,620px);max-height:none;object-fit:cover;object-position:center 25%;border:1px solid rgba(213,184,117,.45);padding:7px;background:rgba(213,184,117,.045);box-shadow:18px 18px 0 rgba(213,184,117,.055)}
+.portrait-caption{display:flex;justify-content:space-between;gap:12px;padding:17px 2px 0;color:#c8b98f;font-size:9px;letter-spacing:1.8px}
+.portrait-caption span:last-child{text-align:right;color:#8f8778}
+.founder-intro{max-width:660px}
+.founder-intro .kicker{margin-bottom:22px}
+.founder-intro .founder-meta{font-size:10px;letter-spacing:2.5px;margin-bottom:14px}
+.founder-intro h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(58px,7vw,92px);font-weight:400;line-height:.98;letter-spacing:-2px;margin:0 0 22px;color:#f1e8d7}
+.founder-intro h2 em,.story-heading h3 em{color:var(--gold);font-style:italic}
+.founder-lead{font-family:Georgia,serif;font-size:23px!important;line-height:1.4!important;color:#d8c18c!important;max-width:490px;margin-bottom:24px!important}
+.founder-intro p:not(.founder-lead){font-size:14px;line-height:1.9;color:#c3bdb1;max-width:570px}
+.founder-cta{display:inline-flex;align-items:center;gap:32px;margin-top:22px;padding:14px 0;border-bottom:1px solid var(--gold);font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--cream)}
+.founder-cta span{color:var(--gold);font-size:18px}
+.founder-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:76px 0 0;border-top:1px solid rgba(213,184,117,.35);border-bottom:1px solid rgba(213,184,117,.35)}
+.founder-stats>div{padding:27px 30px;border-right:1px solid rgba(213,184,117,.2)}
+.founder-stats>div:first-child{padding-left:0}
+.founder-stats>div:last-child{border:0}
+.founder-stats strong{display:block;font-family:Georgia,serif;font-size:42px;font-weight:400;color:var(--gold);line-height:1.15}
+.founder-stats strong span{font-size:25px}
+.founder-stats small{display:block;margin-top:8px;color:#9d9587;font-size:9px;letter-spacing:1.8px}
+.studio-story{display:grid;grid-template-columns:.85fr 1.15fr;gap:10%;padding:92px 0 68px}
+.story-heading h3{font-family:Georgia,serif;font-size:clamp(37px,4.5vw,58px);font-weight:400;line-height:1.12;margin:18px 0}
+.story-copy{padding-top:25px}
+.story-copy p{font-size:14px;line-height:2;color:#c3bdb1;margin:0 0 18px}
+.founder-signoff{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-top:1px solid rgba(213,184,117,.24);color:#a69a7e;font-size:9px;letter-spacing:2px}
+.founder-expertise{padding:76px 0;background:rgba(8,8,7,.5)}
+.founder-expertise .split{align-items:start}
+.founder-expertise h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,4.2vw,54px);line-height:1.12}
+.expertise-metrics{border-top:1px solid rgba(213,184,117,.35)}
+.expertise-metrics .metric{padding:20px 0;border-bottom:1px solid rgba(213,184,117,.2)}
+.expertise-metrics strong{display:block;font-family:Georgia,serif;font-size:32px;font-weight:400;color:var(--gold)}
+.expertise-metrics span{display:block;margin-top:7px;font-size:12px;color:#bcb6aa}
+@media(max-width:760px){.founder-page{padding:55px 0 38px}.founder-hero{grid-template-columns:1fr;gap:42px}.founder-portrait-wrap{max-width:520px}.founder-portrait-wrap .founder-photo{height:auto;max-height:620px;aspect-ratio:4/5}.founder-intro h2{font-size:68px}.founder-stats{margin-top:50px}.founder-stats>div{padding:20px 14px}.founder-stats strong{font-size:32px}.founder-stats small{font-size:8px;letter-spacing:1px}.studio-story{grid-template-columns:1fr;gap:10px;padding:62px 0 45px}.story-copy{padding-top:0}.founder-signoff{flex-direction:column}.founder-expertise{padding:60px 0}}
+@media(max-width:480px){.portrait-caption{font-size:8px;letter-spacing:1px}.founder-intro h2{font-size:58px}.founder-lead{font-size:20px!important}.founder-stats strong{font-size:27px}.founder-stats>div{padding:18px 8px}.founder-stats small{font-size:7px}}
+
 </style></head>
 <body>
 <header><div class="wrap"><nav>
@@ -220,7 +263,17 @@ header .links a[aria-current="page"]:after{right:0}
 <article class="deliver-item"><div class="deliver-copy"><h3>3D Visualisation & Rendering</h3><p>Presentation visuals to communicate design intent and support client review and approvals.</p></div><div class="deliver-icon" aria-hidden="true">◈</div></article>
 <article class="deliver-item"><div class="deliver-copy"><h3>Hardware & Installation Details</h3><p>Hardware references, fixing details and assembly guidance for clearer site execution.</p></div><div class="deliver-icon" aria-hidden="true">⚙</div></article>
 </div><p class="deliver-foot">From <span>concept approval</span> to production-ready documentation.</p></div></section>
-<section class="band page-view page-founder" id="founder"><div class="wrap founder-layout"><div><img class="founder-photo" src="assets/founder-photo.webp" alt="Vikash Jangir, Founder of Purvi Design Studio" loading="lazy"></div><div class="founder-copy"><div class="kicker">The person behind the details</div><div class="founder-meta">Founder & Technical Design Lead</div><h2>Vikash Jangir</h2><p>With 15+ years of experience in design and technical documentation, Vikash leads Purvi Design Studio with a strong focus on furniture and joinery detailing, production-ready shop drawings, and practical manufacturing solutions.</p><p>His expertise includes furniture detailing, kitchen and wardrobe drawings, construction sections and elevations, hardware coordination, cutting lists, material calculations, and 2-axis / 3-axis CNC programming support.</p><p>His approach is simple: every drawing should communicate clearly, support accurate production, and make execution easier for the people building it.</p></div></div></section>
+<section class="band page-view page-founder founder-page" id="founder">
+<div class="wrap">
+<div class="founder-hero">
+ <div class="founder-portrait-wrap"><div class="portrait-index">PURVI DESIGN STUDIO <span> / FOUNDER PROFILE</span></div><img class="founder-photo" src="assets/founder-photo.webp" alt="Vikash Jangir, Founder of Purvi Design Studio" loading="lazy"><div class="portrait-caption"><span>VIKASH JANGIR</span><span>FOUNDER & TECHNICAL DESIGN LEAD</span></div></div>
+ <div class="founder-intro"><div class="kicker">The person behind the precision</div><div class="founder-meta">Founder & Technical Design Lead</div><h2>Vikash<br><em>Jangir.</em></h2><p class="founder-lead">A detail-driven approach to design, documentation and making.</p><p>With over 15 years of experience in design and technical documentation, Vikash leads Purvi Design Studio with a strong focus on furniture and joinery detailing, production-ready shop drawings and practical manufacturing solutions.</p><a class="founder-cta" href="#contact" data-view="contact">Discuss a project with the studio <span>↗</span></a></div>
+</div>
+<div class="founder-stats"><div><strong>15<span>+</span></strong><small>YEARS OF EXPERIENCE</small></div><div><strong>2D <span>+</span> 3D</strong><small>TECHNICAL & VISUAL DOCUMENTATION</small></div><div><strong>01</strong><small>FOCUS — EXECUTION CLARITY</small></div></div>
+<div class="studio-story"><div class="story-heading"><div class="kicker">Our approach</div><h3>Good design deserves<br><em>great detailing.</em></h3></div><div class="story-copy"><p>Purvi Design Studio bridges the gap between design intent and the realities of production. We work to make every detail understandable—from the first dimension to the final installation note.</p><p>Our work covers furniture detailing, kitchen and wardrobe drawings, construction sections and elevations, hardware coordination, cutting lists, material calculations, and 2-axis / 3-axis CNC programming support.</p><p>We believe a good technical drawing does more than describe a product. It gives designers, workshops and site teams the clarity to build it accurately and confidently.</p></div></div>
+<div class="founder-signoff"><span>DESIGN INTENT. TECHNICAL PRECISION. CONFIDENT EXECUTION.</span><span>PURVI DESIGN STUDIO</span></div>
+</div></section>
+<section id="expertise" class="page-view page-founder founder-expertise"><div class="wrap split"><div><div class="kicker">Our expertise</div><h2>Design knowledge backed by manufacturing understanding.</h2><p>15 years of hands-on experience in technical drawings, practical detailing and production-focused problem solving.</p></div><div class="expertise-metrics"><div class="metric"><strong>15+ Years</strong><span>Experience in design and technical documentation</span></div><div class="metric"><strong>2D + 3D</strong><span>Technical drawings and CNC programming support</span></div></div></div></section>
 <section id="expertise" class="page-view page-founder"><div class="wrap split"><div><div class="kicker">Our expertise</div><h2>Design knowledge backed by manufacturing understanding.</h2><p>Purvi Design Studio brings 15 years of experience in design and technical drawings, with a focus on practical detailing, production logic and clear communication between designers and makers.</p></div><div><div class="big">15+ Years</div><p>Experience in design and technical documentation</p><hr style="border:0;border-top:1px solid var(--line);margin:24px 0"><div class="big">2D + 3D</div><p>Technical drawings and CNC programming support</p></div></div></section>
 <section class="band page-view page-contact" id="contact"><div class="wrap"><div class="intro"><div class="kicker">Contact us</div><h2>Let’s discuss your next project.</h2><p>Get in touch with Purvi Design Studio for furniture, millwork, upholstery and interior technical documentation.</p></div><div class="contact-details"><div class="contact-item"><small>Email</small><a href="mailto:designstudiopurvi@gmail.com">designstudiopurvi@gmail.com</a></div><div class="contact-item"><small>Call / WhatsApp</small><a href="https://wa.me/918080366134" target="_blank" rel="noopener">+91 80803 66134</a></div></div><div class="locations"><article class="location-card"><div class="kicker">Location 01</div><h3>Mumbai Office</h3><p>Akurli Road, Patankarwadi, Hanuman Nagar, Kandivali East, Mumbai, Maharashtra 400101</p><a href="https://www.google.com/maps/search/?api=1&query=Akurli%20Rd%2C%20Patankarwadi%2C%20Hanuman%20Nagar%2C%20Kandivali%20East%2C%20Mumbai%2C%20Maharashtra%20400101" target="_blank" rel="noopener">View Mumbai Office on Google Maps ↗</a></article><article class="location-card"><div class="kicker">Location 02</div><h3>Head Office – Kolida, Rajasthan</h3><p>Q5RV+38M, Kolida, Rajasthan, India</p><a href="https://www.google.com/maps/search/?api=1&query=Q5RV%2B38M%20Kolida%2C%20Rajasthan%2C%20India" target="_blank" rel="noopener">View Rajasthan Head Office on Google Maps ↗</a></article></div></div></section>
 </main>
