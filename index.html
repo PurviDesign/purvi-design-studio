@@ -183,16 +183,24 @@ body{background-image:linear-gradient(rgba(9,9,8,.60),rgba(9,9,8,.60)),url("data
 #work,#expertise{background:rgba(9,9,8,.26)}
 @media(max-width:760px){body{background-size:auto,900px 707px;background-attachment:scroll}}
 
+
+/* Navigation switches between focused website pages instead of one long scroll */
+.page-view{display:none!important}
+.page-view.page-active{display:block!important}
+.page-home.page-active{display:flex!important}
+header .links a[aria-current="page"]{color:var(--gold)}
+header .links a[aria-current="page"]:after{right:0}
+
 </style></head>
 <body>
 <header><div class="wrap"><nav>
-<a class="brand" href="#" aria-label="Purvi Design Studio home"><img src="assets/purvi-logo.webp" alt="Purvi Design Studio"></a>
-<div class="links"><a href="#work">Our Work</a><a href="#services">Services</a><a href="#founder">Founder</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div>
-<a class="btn alt" href="#contact">Discuss a Project</a>
+<a class="brand" href="#home" data-view="home" aria-label="Purvi Design Studio home"><img src="assets/purvi-logo.webp" alt="Purvi Design Studio"></a>
+<div class="links"><a href="#home" data-view="home">Home</a><a href="#founder" data-view="founder">Founder</a><a href="#services" data-view="services">Services</a><a href="#contact" data-view="contact">Contact Us</a></div>
+<a class="btn alt" href="#contact" data-view="contact">Discuss a Project</a>
 </nav></div></header>
 <main>
-<div class="hero hero-minimal"><div class="wrap hero-minimal-wrap"><h1>Turning design<br>into precision.</h1></div></div>
-<section id="work"><div class="wrap">
+<div class="hero hero-minimal page-view page-home"><div class="wrap hero-minimal-wrap"><h1>Turning design<br>into precision.</h1></div></div>
+<section id="work" class="page-view page-services"><div class="wrap">
 <div class="intro"><div class="kicker">Selected work</div><h2>Explore our drawing portfolio.</h2><p>Select a discipline to view the relevant technical drawing samples. Confidential project and client information has been concealed.</p></div>
 <div class="category-grid" aria-label="Portfolio categories">
 <button class="category-card" type="button" data-category="millwork"><span class="num">01 / PORTFOLIO</span><h3>Millwork Drawings</h3><p>Furniture, joinery, kitchen and wardrobe technical detailing.</p><span class="count">14 drawing samples →</span></button>
@@ -204,7 +212,7 @@ body{background-image:linear-gradient(rgba(9,9,8,.60),rgba(9,9,8,.60)),url("data
 <div class="empty-state" id="gfcEmpty" hidden><h3>GFC Drawing Portfolio Coming Soon</h3><p>Approved GFC samples will be added here once available.</p></div>
 <p class="portfolio-note" id="portfolioNote" hidden style="font-size:12px;color:var(--muted);margin-top:18px">Portfolio samples are displayed for reference. Client and project-identifying details have been masked.</p>
 </div></section>
-<section class="deliver-section" id="services"><div class="wrap deliver-wrap"><h2 class="deliver-title">WHAT YOU RECEIVE</h2><div class="deliver-rule"></div><p class="deliver-lead">Production-ready documentation and visual support for architects, interior designers, contractors and furniture manufacturers.</p><div class="deliver-list">
+<section class="deliver-section page-view page-services" id="services"><div class="wrap deliver-wrap"><h2 class="deliver-title">WHAT YOU RECEIVE</h2><div class="deliver-rule"></div><p class="deliver-lead">Production-ready documentation and visual support for architects, interior designers, contractors and furniture manufacturers.</p><div class="deliver-list">
 <article class="deliver-item"><div class="deliver-copy"><h3>Furniture Production Drawings</h3><p>Detailed plans, elevations, sections and joinery details for workshop manufacturing and installation.</p></div><div class="deliver-icon" aria-hidden="true">▤</div></article>
 <article class="deliver-item"><div class="deliver-copy"><h3>Interior Shop Drawings (GFC)</h3><p>Furniture layouts, wall elevations, kitchen and wardrobe detailing, RCP and electrical coordination.</p></div><div class="deliver-icon" aria-hidden="true">⌂</div></article>
 <article class="deliver-item"><div class="deliver-copy"><h3>Material Calculations & Cutting Lists</h3><p>Panel-wise quantities, material take-offs and cutting information to support costing and fabrication.</p></div><div class="deliver-icon" aria-hidden="true">尺</div></article>
@@ -212,14 +220,33 @@ body{background-image:linear-gradient(rgba(9,9,8,.60),rgba(9,9,8,.60)),url("data
 <article class="deliver-item"><div class="deliver-copy"><h3>3D Visualisation & Rendering</h3><p>Presentation visuals to communicate design intent and support client review and approvals.</p></div><div class="deliver-icon" aria-hidden="true">◈</div></article>
 <article class="deliver-item"><div class="deliver-copy"><h3>Hardware & Installation Details</h3><p>Hardware references, fixing details and assembly guidance for clearer site execution.</p></div><div class="deliver-icon" aria-hidden="true">⚙</div></article>
 </div><p class="deliver-foot">From <span>concept approval</span> to production-ready documentation.</p></div></section>
-<section class="band" id="founder"><div class="wrap founder-layout"><div><img class="founder-photo" src="assets/founder-photo.webp" alt="Vikash Jangir, Founder of Purvi Design Studio" loading="lazy"></div><div class="founder-copy"><div class="kicker">The person behind the details</div><div class="founder-meta">Founder & Technical Design Lead</div><h2>Vikash Jangir</h2><p>With 15+ years of experience in design and technical documentation, Vikash leads Purvi Design Studio with a strong focus on furniture and joinery detailing, production-ready shop drawings, and practical manufacturing solutions.</p><p>His expertise includes furniture detailing, kitchen and wardrobe drawings, construction sections and elevations, hardware coordination, cutting lists, material calculations, and 2-axis / 3-axis CNC programming support.</p><p>His approach is simple: every drawing should communicate clearly, support accurate production, and make execution easier for the people building it.</p></div></div></section>
-<section id="expertise"><div class="wrap split"><div><div class="kicker">Our expertise</div><h2>Design knowledge backed by manufacturing understanding.</h2><p>Purvi Design Studio brings 15 years of experience in design and technical drawings, with a focus on practical detailing, production logic and clear communication between designers and makers.</p></div><div><div class="big">15+ Years</div><p>Experience in design and technical documentation</p><hr style="border:0;border-top:1px solid var(--line);margin:24px 0"><div class="big">2D + 3D</div><p>Technical drawings and CNC programming support</p></div></div></section>
-<section class="band" id="contact"><div class="wrap"><div class="intro"><div class="kicker">Contact us</div><h2>Let’s discuss your next project.</h2><p>Get in touch with Purvi Design Studio for furniture, millwork, upholstery and interior technical documentation.</p></div><div class="contact-details"><div class="contact-item"><small>Email</small><a href="mailto:designstudiopurvi@gmail.com">designstudiopurvi@gmail.com</a></div><div class="contact-item"><small>Call / WhatsApp</small><a href="https://wa.me/918080366134" target="_blank" rel="noopener">+91 80803 66134</a></div></div><div class="locations"><article class="location-card"><div class="kicker">Location 01</div><h3>Mumbai Office</h3><p>Akurli Road, Patankarwadi, Hanuman Nagar, Kandivali East, Mumbai, Maharashtra 400101</p><a href="https://www.google.com/maps/search/?api=1&query=Akurli%20Rd%2C%20Patankarwadi%2C%20Hanuman%20Nagar%2C%20Kandivali%20East%2C%20Mumbai%2C%20Maharashtra%20400101" target="_blank" rel="noopener">View Mumbai Office on Google Maps ↗</a></article><article class="location-card"><div class="kicker">Location 02</div><h3>Head Office – Kolida, Rajasthan</h3><p>Q5RV+38M, Kolida, Rajasthan, India</p><a href="https://www.google.com/maps/search/?api=1&query=Q5RV%2B38M%20Kolida%2C%20Rajasthan%2C%20India" target="_blank" rel="noopener">View Rajasthan Head Office on Google Maps ↗</a></article></div></div></section>
+<section class="band page-view page-founder" id="founder"><div class="wrap founder-layout"><div><img class="founder-photo" src="assets/founder-photo.webp" alt="Vikash Jangir, Founder of Purvi Design Studio" loading="lazy"></div><div class="founder-copy"><div class="kicker">The person behind the details</div><div class="founder-meta">Founder & Technical Design Lead</div><h2>Vikash Jangir</h2><p>With 15+ years of experience in design and technical documentation, Vikash leads Purvi Design Studio with a strong focus on furniture and joinery detailing, production-ready shop drawings, and practical manufacturing solutions.</p><p>His expertise includes furniture detailing, kitchen and wardrobe drawings, construction sections and elevations, hardware coordination, cutting lists, material calculations, and 2-axis / 3-axis CNC programming support.</p><p>His approach is simple: every drawing should communicate clearly, support accurate production, and make execution easier for the people building it.</p></div></div></section>
+<section id="expertise" class="page-view page-founder"><div class="wrap split"><div><div class="kicker">Our expertise</div><h2>Design knowledge backed by manufacturing understanding.</h2><p>Purvi Design Studio brings 15 years of experience in design and technical drawings, with a focus on practical detailing, production logic and clear communication between designers and makers.</p></div><div><div class="big">15+ Years</div><p>Experience in design and technical documentation</p><hr style="border:0;border-top:1px solid var(--line);margin:24px 0"><div class="big">2D + 3D</div><p>Technical drawings and CNC programming support</p></div></div></section>
+<section class="band page-view page-contact" id="contact"><div class="wrap"><div class="intro"><div class="kicker">Contact us</div><h2>Let’s discuss your next project.</h2><p>Get in touch with Purvi Design Studio for furniture, millwork, upholstery and interior technical documentation.</p></div><div class="contact-details"><div class="contact-item"><small>Email</small><a href="mailto:designstudiopurvi@gmail.com">designstudiopurvi@gmail.com</a></div><div class="contact-item"><small>Call / WhatsApp</small><a href="https://wa.me/918080366134" target="_blank" rel="noopener">+91 80803 66134</a></div></div><div class="locations"><article class="location-card"><div class="kicker">Location 01</div><h3>Mumbai Office</h3><p>Akurli Road, Patankarwadi, Hanuman Nagar, Kandivali East, Mumbai, Maharashtra 400101</p><a href="https://www.google.com/maps/search/?api=1&query=Akurli%20Rd%2C%20Patankarwadi%2C%20Hanuman%20Nagar%2C%20Kandivali%20East%2C%20Mumbai%2C%20Maharashtra%20400101" target="_blank" rel="noopener">View Mumbai Office on Google Maps ↗</a></article><article class="location-card"><div class="kicker">Location 02</div><h3>Head Office – Kolida, Rajasthan</h3><p>Q5RV+38M, Kolida, Rajasthan, India</p><a href="https://www.google.com/maps/search/?api=1&query=Q5RV%2B38M%20Kolida%2C%20Rajasthan%2C%20India" target="_blank" rel="noopener">View Rajasthan Head Office on Google Maps ↗</a></article></div></div></section>
 </main>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio drawing preview"><button type="button" id="closeLightbox" aria-label="Close preview">×</button><img id="lightboxImage" src="" alt="Expanded technical drawing preview"></div>
 <footer><div class="wrap">© <span id="year"></span> Purvi Design Studio. All rights reserved.</div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+const pageViews={home:['.page-home'],founder:['.page-founder'],services:['.page-services'],contact:['.page-contact']};
+function showPage(page,updateHash=true){
+ const selected=pageViews[page]?page:'home';
+ document.querySelectorAll('.page-view').forEach(el=>el.classList.remove('page-active'));
+ pageViews[selected].forEach(selector=>document.querySelectorAll(selector).forEach(el=>el.classList.add('page-active')));
+ document.querySelectorAll('header [data-view]').forEach(link=>{
+  if(link.classList.contains('brand'))return;
+  if(link.dataset.view===selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+ });
+ if(updateHash)history.pushState({page:selected},'',selected==='home'?'#home':'#'+selected);
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('[data-view]').forEach(link=>link.addEventListener('click',event=>{
+ event.preventDefault();showPage(link.dataset.view);
+}));
+window.addEventListener('popstate',()=>showPage(location.hash.replace('#','')||'home',false));
+showPage(location.hash.replace('#','')||'home',false);
+
 const files={millwork:[1,2,3,4,9,10,11,12,13,16,17,18,19,22],upholstery:[5,6,7,8,20,21],gfc:[]};
 const titles={millwork:'Millwork Drawings',upholstery:'Upholstery Drawings',gfc:'GFC Drawings'};
 const gallery=document.getElementById('portfolioGallery'),empty=document.getElementById('gfcEmpty');
