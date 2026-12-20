@@ -132,6 +132,31 @@ body{background-color:#090908;background-image:linear-gradient(rgba(9,9,8,.91),r
 .category-card,.portfolio-card,.contact-item,.location-card,.hero-feature{backdrop-filter:blur(2px)}
 @media(max-width:760px){body{background-size:auto,720px 590px;background-attachment:scroll}}
 
+
+/* Larger brand mark and double-size desktop navigation typography */
+header nav{min-height:154px;gap:24px}
+header .brand img{width:390px;max-height:136px;object-fit:contain}
+header .links{gap:27px}
+header .links a{font-size:26px;line-height:1.2;white-space:nowrap}
+header nav>.btn{font-size:24px;padding:20px 28px;white-space:nowrap}
+@media(max-width:1100px){
+ header nav{min-height:128px}
+ header .brand img{width:300px;max-height:108px}
+ header .links{gap:15px}
+ header .links a{font-size:19px}
+ header nav>.btn{font-size:18px;padding:15px 19px}
+}
+@media(max-width:760px){
+ header nav{min-height:100px}
+ header .brand img{width:240px;max-height:86px}
+ header nav>.btn{font-size:15px;padding:12px 14px}
+}
+@media(max-width:520px){
+ header nav{min-height:88px}
+ header .brand img{width:195px;max-height:72px}
+ header nav>.btn{font-size:12px;padding:10px 11px}
+}
+
 </style></head>
 <body>
 <header><div class="wrap"><nav>
