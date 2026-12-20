@@ -334,7 +334,7 @@ document.querySelectorAll('[data-view]').forEach(link=>link.addEventListener('cl
 window.addEventListener('popstate',()=>showPage(location.hash.replace('#','')||'home',false));
 showPage(location.hash.replace('#','')||'home',false);
 
-const files={millwork:[1,2,3,4,9,10,11,12,13,16,17,18,19,22],upholstery:[5,6,7,8,20,21],gfc:[],renders:[]};
+const files={millwork:[1,2,3,4,9,10,11,12,13,16,17,18,19,22],upholstery:[5,6,7,8,20,21],gfc:[],renders:[1,2,3,4,5,6]};
 const titles={millwork:'Millwork Drawings',upholstery:'Upholstery Drawings',gfc:'GFC Drawings',renders:'3D Renderings'};
 const gallery=document.getElementById('portfolioGallery'),empty=document.getElementById('gfcEmpty');
 const galleryHead=document.getElementById('galleryHead'),portfolioNote=document.getElementById('portfolioNote');
@@ -351,8 +351,8 @@ function showCategory(category){
  files[category].forEach(number=>{
   const name=String(number).padStart(2,'0');
   const figure=document.createElement('figure');figure.className='portfolio-card';
-  const button=document.createElement('button');button.type='button';button.className='preview';button.dataset.image='assets/'+number+'_redacted.jpg';button.setAttribute('aria-label','Open '+titles[category]+' sample '+name);
-  const img=document.createElement('img');img.src=button.dataset.image;img.alt=titles[category]+' technical drawing '+name;img.loading='lazy';
+  const button=document.createElement('button');button.type='button';button.className='preview';button.dataset.image=category==='renders'?'assets/render-'+name+'.jpg':'assets/'+number+'_redacted.jpg';button.setAttribute('aria-label','Open '+titles[category]+' sample '+name);
+  const img=document.createElement('img');img.src=button.dataset.image;img.alt=titles[category]+(category==='renders'?' interior visualisation ':' technical drawing ')+name;img.loading='lazy';
   button.appendChild(img);
   const caption=document.createElement('figcaption');caption.textContent=titles[category]+' · '+name+' — click to enlarge';
   figure.appendChild(button);figure.appendChild(caption);gallery.appendChild(figure);
